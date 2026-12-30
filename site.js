@@ -5,7 +5,7 @@
                 Once it is set, they all go to it, in the same tab.
    COHORT_START The founding cohort start date, written the way it should
                 read, for example '6 November 2026'. While it is empty the
-                page says "Starts once six coaches are in".
+                page says "Dates agreed once six coaches are in".
 */
 const BOOKING_URL = '';
 const COHORT_START = '';
@@ -40,7 +40,7 @@ const COHORT_START = '';
 
     /* ---- Cohort start -------------------------------------------------- */
     var start = (typeof COHORT_START === 'string') ? COHORT_START.trim() : '';
-    var startText = start ? 'Starts ' + start : 'Starts once six coaches are in';
+    var startText = start ? 'Starts ' + start : 'Dates agreed once six coaches are in';
     each(doc.querySelectorAll('[data-cohort-start]'), function (el) {
       el.textContent = startText;
     });
